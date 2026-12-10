@@ -2,7 +2,7 @@
 
 ### From the lessons of the past. For the world we create.
 
-**[Explore the knowledge archive](https://loreandmatter.com/en/)**
+**[Explore the knowledge archive](https://loreandmatter.com/en/)** · **[Contribute to the public article repository](https://github.com/Loreandmatter/articles)**
 
 Lore & Matter is a multilingual knowledge project exploring historical technologies, traditional skills, natural materials, and the connections between past experience and modern scientific understanding.
 
@@ -25,26 +25,21 @@ Our purpose is to **preserve useful knowledge, examine the evidence behind it, a
 - **Health & Care** — historical practices considered alongside modern evidence and safety
 - **Science & Discovery** — experiments, discoveries, and the development of ideas
 
-### Knowledge across six languages
+### Public article corpus vs. private site codebase
 
-The archive is available in **Serbian, English, German, Spanish, French, and Portuguese**. The aim is consistent meaning and evidence across languages, with terminology that reads naturally in each one.
+The public **[`Loreandmatter/articles`](https://github.com/Loreandmatter/articles)** repository publishes the multilingual article Markdown files across **Serbian (`sr`), English (`en`), German (`de`), Spanish (`es`), French (`fr`), and Portuguese (`pt`)** so readers, craftspeople, researchers, and translators can inspect articles, report gaps, improve sources, and propose new topics.
 
-### Our approach
-
-- **Evidence first:** distinguish primary documentation, research findings, tradition, and interpretation.
-- **Historical accuracy:** avoid presenting the earliest surviving record as proof of the world's first invention.
-- **Safety and context:** explain the limits, conditions, and risks of practical techniques.
-- **Transparent improvement:** welcome corrections and stronger sources.
-- **Accessible learning:** make complex topics understandable without overstating certainty.
+The website engine, design system, infrastructure, and media tooling remain in a separate private repository.
 
 ### Contribute to better knowledge
 
-Found an incorrect date, an unsupported claim, a translation issue, or a missing safety qualification? We welcome clear corrections and source suggestions. Include the article URL, language, affected passage, and supporting evidence.
+- **Edit or open an Issue on GitHub:** Browse [`Loreandmatter/articles`](https://github.com/Loreandmatter/articles), use the [Error Report](https://github.com/Loreandmatter/articles/issues/new?template=01-report-error.yml), [New Topic Proposal](https://github.com/Loreandmatter/articles/issues/new?template=02-propose-article.yml), or join [Discussions](https://github.com/Loreandmatter/articles/discussions).
+- **No GitHub account needed:** Every article page on `loreandmatter.com` includes a built-in **Report an error** form, or you can write via [Contact](https://loreandmatter.com/en/contact/).
 
-[How to contribute](https://github.com/Loreandmatter/.github/blob/main/CONTRIBUTING.md) · [Editorial principles](https://github.com/Loreandmatter/.github/blob/main/docs/EDITORIAL_PRINCIPLES.md) · [Contact](https://loreandmatter.com/en/contact/)
+[How to contribute](https://github.com/Loreandmatter/.github/blob/main/CONTRIBUTING.md) · [Editorial principles](https://github.com/Loreandmatter/.github/blob/main/docs/EDITORIAL_PRINCIPLES.md) · [Licensing](https://github.com/Loreandmatter/.github/blob/main/docs/LICENSING.md)
 
 ### Explore & learn more
 
 [**Visit Lore & Matter**](https://loreandmatter.com/en/) · [Editorial standards](https://loreandmatter.com/en/editorial/) · [Corrections](https://loreandmatter.com/en/corrections/) · [AI-use disclosure](https://loreandmatter.com/en/ai-use/) · [Legal and safety information](https://loreandmatter.com/en/legal/)
 
-*Lore & Matter is an educational archive, not a substitute for qualified professional advice. This public organization profile is informational and does not publish or license the private website source code or article collection.*
+*Lore & Matter is an educational archive, not a substitute for qualified professional advice. Public article texts in [`Loreandmatter/articles`](https://github.com/Loreandmatter/articles) follow that repository's CC BY-SA 4.0 license; the website codebase and visual assets remain separate.*
