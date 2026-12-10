@@ -1,21 +1,19 @@
 # Copyright, Licensing, and Reuse
 
-This GitHub repository contains only documentation for the **Lore & Matter GitHub organization**.
+This GitHub organization clearly separates its **public knowledge archive** from its **private website engine and brand assets**.
 
-## Separate projects, separate rights
+## Public Article Repository (`Loreandmatter/articles`)
 
-Public availability of this organization profile does not mean that the website source code, its article collection, translations, images, or other assets have been released under an open-source or open-content license.
+- Article Markdown texts and community documentation published in [`Loreandmatter/articles`](https://github.com/Loreandmatter/articles) are licensed under the **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** license (`LICENSE`).
+- By submitting a pull request or contribution to [`Loreandmatter/articles`](https://github.com/Loreandmatter/articles), contributors confirm their submission is their original work (or properly permitted) and license it under CC BY-SA 4.0, enabling Lore & Matter to publish accepted revisions on `loreandmatter.com` with attribution.
 
-Different project repositories may have separate license terms, and some materials may remain private or subject to third-party rights. Always review a repository's explicit LICENSE file and any asset-specific notices before copying or redistributing its contents.
+## Private Codebase, Brand, and Separate Assets
 
-The published website's [legal information](https://loreandmatter.com/en/legal/) may also apply to articles, text, images, and other media.
+- Opening [`Loreandmatter/articles`](https://github.com/Loreandmatter/articles) does **not** release or open-source the website's Astro source code, design system, deployment scripts, illustrations, photography, trademarks, or third-party embedded media.
+- Those materials remain separate and governed by the website's [legal information](https://loreandmatter.com/en/legal/) and applicable repository/asset notices.
 
-## Contributions
+## Reuse Inquiries
 
-Submitting a correction or suggestion does not automatically transfer copyright or authorize unrestricted republication of someone else's work. Obtain the necessary permissions for material you contribute and follow repository-specific contribution conditions.
+For reuse, attribution, or licensing questions beyond CC BY-SA 4.0 scope, use the site's [contact page](https://loreandmatter.com/en/contact/).
 
-Any future publicly contributed article corpus would require an explicit rights and publication policy before release.
-
-For reuse or licensing questions, use the site's [contact page](https://loreandmatter.com/en/contact/).
-
-This guidance is informational and is not a blanket license grant or legal opinion.
+This guidance is informational and is not a legal opinion.
